@@ -6,7 +6,8 @@ Fictional documents used to test and demonstrate [PDF to Markdown with OCR and R
 |---|---|
 | `invoice.pdf` | Line items in a table with borders |
 | `financial-report.pdf` | A table without borders, headings and a table with borders |
-| `scanned-contract-pt.pdf` | A slightly crooked scan in Portuguese, read with OCR |
+| `scanned-contract-pt.pdf` | A slightly crooked scan in Portuguese, read with OCR (set `ocrLanguages` to `por`) |
+| `employee-handbook.pdf` | Three pages with tables, for reading page by page |
 
 Result for `invoice.pdf`:
 
